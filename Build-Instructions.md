@@ -126,4 +126,4 @@ Plumbing
 
 Magnetic Accessories
 ===
-The board holders and feeders are adhered to the bed with magnets. Use a pair of channel locks to push the magnets into the accessories, then use a second magnet to push the former in so that it's perfectly flush or even a little under the surface. This will keep the accessory for teetering on the magnet surfaces.
+The board holders and feeders are adhered to the bed with magnets. Use a pair of channel locks to push the magnets into the accessories, then use a second magnet to push the former in so that it's perfectly flush or even a little under the surface. This will keep the accessory from teetering on the magnet surfaces.
