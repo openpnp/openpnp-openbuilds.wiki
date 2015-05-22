@@ -10,7 +10,7 @@ If this build sounds complex, or it seems like the instructions are not very goo
 
 Getting Help
 ===
-See the [OpenPnP Home Page](http://openpnp.org) for information about staying in touch. The IRC channel is the best bet for live help and the mailing list is the second best. Be prepared to show pictures of what you are having trouble with.
+See the [OpenPnP Home Page](http://openpnp.org) for information about staying in touch. The IRC channel is the best bet for live help and the mailing list is the second best. Be prepared to show photos of what you are having trouble with.
 
 Tools and Equipment Needed
 ===
@@ -29,12 +29,15 @@ Overview
 ===
 The machine is a dual nozzle, cartesian, belt driven pick and place. It has a Y axis that extends away from the operator, an X axis that moves left and right in front of the operator, two Z axes that move up and down and two C axes that rotate the parts. The Z axes are pushed down by a cam on a stepper motor and each has a spring to return it to the top. The C axes are hollow shaft NEMA 8 stepper motors.
 
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/overview_front.jpg)
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/overview_top.jpg)
+
 3D Printed Parts
 ===
 All parts on the original build are printed from ABS on a Lulzbot Mini using the "Normal" quality profile. See https://github.com/openpnp/openpnp-openbuilds/tree/develop/Mechanical/3D%20Printed/STL for the STLs.
 
 You will need the following quantities of the listed parts:
-**TODO: 3d printed part list**
+**TODO: 3D printed part list**
 
 Frame
 ===
@@ -59,16 +62,19 @@ X Axis
  
 Head
 ===
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/head_closeup.jpg)
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/camera_closeup.jpg)
 
 Z Axes
 ---
 * There are two Z axes. Each uses a 50mm length of rail. If you bought the rails in the BOM you should have rails that are 100mm long. Use a Dremel cutoff disk to cut one into two 50mm parts.
 * Be VERY careful when installing the carriages into the rails. If you notice that it's difficult to slide them on and you force it it's likely that the little ball bearings will fly out. They can be snapped back in with a pair of tweezers. If your carriages came on little plastic blocks, DO NOT REMOVE THEM. Place the plastic block against the metal rail end to end and slide the carriage from one to the other. Always do this if you can.
 * Use a screwdriver to lift the contact lever of the Z home switch before sliding the Z cam onto the stepper shaft.
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/z_detail.jpg)
  
 C Axes
 ---
-* Pretty simple. See the pictures.
+* Pretty simple. See the photos.
 * Don't forget the small o-ring that goes around the shaft of each C axis motor before screwing it into the C mount.
 * A drop of a teflon or silicone based lubricant on the shaft o-ring helps keeps the motion smooth. Just rub it around the o-ring.
 
@@ -82,26 +88,41 @@ Home Switches
 * See photos for mounting positions of home switches. You will need to experiment a bit to find what works for your machine.
 * Home switches can be Normally Closed (NC) or Normally Open (NO). I used NC on X and Y and NO on Z, only because my Z switch had a broken contact on NC. Whatever you use, just make sure to set them up properly in the Smoothie config.
 
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/x_y_home_switch_locations.jpg)
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/z_home_switch_detail.jpg)
+
 Electronics
 ===
-The electronics are pretty basic, especially if you've built any type of CNC machine previously. See the Electronics and Plumbing Diagram for the layout. Pay very careful attention to polarities when hooking things up and when you aren't sure, ask for help before applying power.
+The electronics are pretty basic, especially if you've built any type of CNC machine previously. See the [Electronics and Plumbing Diagram](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/Electronics%20and%20Plumbing.png) for the layout. Pay very careful attention to polarities when hooking things up and when you aren't sure, ask for help before applying power.
+
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/Electronics%20and%20Plumbing.png) 
 
 Flyback Diodes
 ---
 * Make sure to install flyback diodes on the vacuum pump and the four solenoids. You can use any basic power diode such as a [1N4001](http://www.adafruit.com/products/755). The diodes should be installed so that the cathode (line) connects to the positive connection and the anode to the negative. See the photos for an example.
 
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/pump_diode.jpg)
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/solenoid_diodes.jpg)
+
+
 Smoothieboard
 ---
-* You'll need to solder and install 3 jumpers on the Smoothieboard. See the Electronics and Plumbing Diagram for the location of the jumpers and the photos for a detailed look at them installed.
+* You'll need to solder and install 3 jumpers on the Smoothieboard. See the [Electronics and Plumbing Diagram](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/Electronics%20and%20Plumbing.png) for the location of the jumpers and the photos for a detailed look at them installed.
 * When setting up the power for the Smoothieboard pay very, VERY close attention to polarity. The Smoothieboard is labeled in a very confusing way.
  
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/smoothie_jumpers.jpg)
+
 Plumbing
 ===
-* See the Electronics and Plumbing Diagram for an overview.
+* See the [Electronics and Plumbing Diagram](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/Electronics%20and%20Plumbing.png) for an overview.
 * Zip ties can be used to join the large aquarium tubing to the smaller hard tubing. Just slide a few inches of the smaller tubing inside the larger and clamp it down with a small zip tie.
 * You can also use zip ties to mount the exhaust to a short jumper of tubing.
 * Gently heat the end of the large tubing to fit it over the vacuum pump ports. Make sure you don't get it too close to a flame or it will deform.
 * The hard tubing terminates at the nozzles. On my prints of the C mount I was able to just cut the tubing at a little angle and then shove it into the C mount holes. If yours is loose just add a little hot glue to make a good seal.
+* Note that the photos show pressure sensors. These are not currently used and should be left out.
+
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/plumbing_detail.jpg)
+![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/solenoid_detail.jpg)
 
 Magnetic Accessories
 ===
