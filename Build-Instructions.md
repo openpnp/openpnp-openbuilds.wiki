@@ -140,6 +140,21 @@ Plumbing
 ![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/plumbing_detail.jpg)
 ![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/solenoid_detail.jpg)
 
+Configuration
+===
+
+OpenPnP
+---
+1. Start OpenPnP at least once so that your configuration is created.
+2. Then copy https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/OpenPnP/machine.xml to your [OpenPnP configuration directory](https://github.com/openpnp/openpnp/wiki/FAQ#where-are-configuration-and-log-files-located). 
+3. Edit the machine.xml file and change the serial port in the driver section to the correct port for your machine.
+4. Start OpenPnP and it will load the new config. 
+
+Smoothie
+---
+1. Copy the Smoothie config file located at https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Smoothie/config to your Smoothie's SD card.
+2. Make any changes specific to your machine. I suggest reviewing each line and make sure you understand why it's there before using the machine.
+
 Magnetic Accessories
 ===
 The board holders and feeders are adhered to the bed with magnets. Use a pair of channel locks to push the magnets into the accessories, then use a second magnet to push the former in so that it's perfectly flush or even a little under the surface. This will keep the accessory from teetering on the magnet surfaces.
