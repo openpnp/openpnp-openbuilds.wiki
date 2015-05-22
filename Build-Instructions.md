@@ -25,6 +25,10 @@ Tools and Equipment Needed
 * Tweezers.
 * All of the zip ties. In the world.
 
+Bill of Materials
+===
+https://docs.google.com/spreadsheets/d/1Jt3jb6zsk9aa-5eUBTdAOFm7u1YypV3FqZMti7bdn9s/edit?usp=sharing
+
 Overview
 ===
 The machine is a dual nozzle, cartesian, belt driven pick and place. It has a Y axis that extends away from the operator, an X axis that moves left and right in front of the operator, two Z axes that move up and down and two C axes that rotate the parts. The Z axes are pushed down by a cam on a stepper motor and each has a spring to return it to the top. The C axes are hollow shaft NEMA 8 stepper motors.
