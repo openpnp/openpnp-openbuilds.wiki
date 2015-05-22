@@ -40,6 +40,14 @@ Frame
 ===
 The frame is made up of OpenBuilds v-slot extrusions. OpenBuilds has many documents and videos showing how to build their machines, so it is not duplicated here. See the photos for the general idea or look at the CAD drawings.
 
+Bed
+===
+The bed is made up of 5/8" thick melamine coated MDF with a thin sheet of steel bound to the top. The steel is used to provide a ferrous surface for magnetic accessories to attach to. The melamine is probably not needed - I used it before I decided to use the steel. Regular MDF should work fine.
+
+Once you have measured and cut the MDF steel you can bind the steel to the MDF with Gorilla Glue. After spritzing with water (see Gorilla Glue instructions) and spreading the glue in a thin layer, apply the sheet steel and then place another piece of MDF on top to keep it flat. Then find lots of heavy things to go on top of that for clamping force and let it sit overnight.
+
+Make sure you don't get too much glue leaking out the edges and bind the two pieces of MDF together.
+
 Y Axis
 ===
 * The Y axis has two OpenBuilds carriages that mount to the bottom of the X axis gantry. The threads for the mounting holes in the Y carriages must be drilled out to allow an M5 screw to slip through.
@@ -94,3 +102,7 @@ Plumbing
 * You can also use zip ties to mount the exhaust to a short jumper of tubing.
 * Gently heat the end of the large tubing to fit it over the vacuum pump ports. Make sure you don't get it too close to a flame or it will deform.
 * The hard tubing terminates at the nozzles. On my prints of the C mount I was able to just cut the tubing at a little angle and then shove it into the C mount holes. If yours is loose just add a little hot glue to make a good seal.
+
+Magnetic Accessories
+===
+The board holders and feeders are adhered to the bed with magnets. Use a pair of channel locks to push the magnets into the accessories, then use a second magnet to push the former in so that it's perfectly flush or even a little under the surface. This will keep the accessory for teetering on the magnet surfaces.
