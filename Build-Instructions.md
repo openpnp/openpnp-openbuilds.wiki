@@ -47,9 +47,9 @@ Bed
 ===
 The bed is made up of 5/8" thick melamine coated MDF with a thin sheet of steel bound to the top. The steel is used to provide a ferrous surface for magnetic accessories to attach to. The melamine is probably not needed - I used it before I decided to use the steel. Regular MDF should work fine.
 
-Once you have measured and cut the MDF steel you can bind the steel to the MDF with Gorilla Glue. After spritzing with water (see Gorilla Glue instructions) and spreading the glue in a thin layer, apply the sheet steel and then place another piece of MDF on top to keep it flat. Then find lots of heavy things to go on top of that for clamping force and let it sit overnight.
+Once you have measured and cut the MDF and steel you can bind the steel to the MDF with Gorilla Glue. After spritzing with water (see Gorilla Glue instructions) and spreading the glue in a thin layer, apply the sheet steel and then place another piece of MDF on top to keep it flat. Then find lots of heavy things to go on top of that for clamping force and let it sit overnight.
 
-Make sure you don't get too much glue leaking out the edges and bind the two pieces of MDF together.
+Make sure you don't get too much glue leaking out the edges or you will bind the two pieces of MDF together.
 
 Y Axis
 ===
