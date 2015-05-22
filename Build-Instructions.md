@@ -4,11 +4,93 @@ These instructions are not intended to be an exhaustive step by step, but instea
 
 You should have a working knowledge of electronics, including safely hooking up high voltage / AC current, working with CNC controllers and stepper motors, basic wiring, GCode and working with the Smoothie motion controller. It will help if you have previously built a 3D printer, CNC router, laser cutter or other similar machine.
 
-Tools Needed
----
-* 3D Printer for printing the plastic parts.
-* Phillips and slotted screwdrivers.
-* Hex wrenches in metric and standard sizes.
-* Wire cutters, strippers and crimpers for Dupont connectors.
-* 
+This build is not for the faint of heart or inexperienced builder. It was originally developed piecemeal and the design shows that. You will have to be inventive and creative to have a complete, and working machine.
 
+If this build sounds complex, or it seems like the instructions are not very good... you are correct! I suggest waiting for the next revision which will be far easier to build.
+
+Getting Help
+===
+See the [OpenPnP Home Page](http://openpnp.org) for information about staying in touch. The IRC channel is the best bet for live help and the mailing list is the second best. Be prepared to show pictures of what you are having trouble with.
+
+Tools and Equipment Needed
+===
+* 3D Printer for printing the plastic parts. The original build uses ABS and that is what is recommended.
+* Phillips and slotted screwdrivers.
+* Hex wrenches in metric and imperial sizes.
+* Wire cutters, strippers and crimpers for Dupont connectors.
+* Heat shrink tubing in many sizes.
+* 22 gauge hookup wire in a variety of colors.
+* Basic multi meter with continuity testing.
+* Needle nose and channel lock pliers.
+* Tweezers.
+* All of the zip ties. In the world.
+
+Overview
+===
+The machine is a dual nozzle, cartesian, belt driven pick and place. It has a Y axis that extends away from the operator, an X axis that moves left and right in front of the operator, two Z axes that move up and down and two C axes that rotate the parts. The Z axes are pushed down by a cam on a stepper motor and each has a spring to return it to the top. The C axes are hollow shaft NEMA 8 stepper motors.
+
+3D Printed Parts
+===
+All parts on the original build are printed from ABS on a Lulzbot Mini using the "Normal" quality profile. See https://github.com/openpnp/openpnp-openbuilds/tree/develop/Mechanical/3D%20Printed/STL for the STLs.
+
+You will need the following quantities of the listed parts:
+**TODO: 3d printed part list**
+
+Frame
+===
+The frame is made up of OpenBuilds v-slot extrusions. OpenBuilds has many documents and videos showing how to build their machines, so it is not duplicated here. See the photos for the general idea or look at the CAD drawings.
+
+Y Axis
+===
+* The Y axis has two OpenBuilds carriages that mount to the bottom of the X axis gantry. The threads for the mounting holes in the Y carriages must be drilled out to allow an M5 screw to slip through.
+* The Y axis has two stepper motors that must be wired together for one driver. The motors must turn in opposite directions, so swap the coil pairs when you join them.
+
+X Axis
+===
+* See photos, nothing tricky here.
+ 
+Head
+===
+
+Z Axes
+---
+* There are two Z axes. Each uses a 50mm length of rail. If you bought the rails in the BOM you should have rails that are 100mm long. Use a Dremel cutoff disk to cut one into two 50mm parts.
+* Be VERY careful when installing the carriages into the rails. If you notice that it's difficult to slide them on and you force it it's likely that the little ball bearings will fly out. They can be snapped back in with a pair of tweezers. If your carriages came on little plastic blocks, DO NOT REMOVE THEM. Place the plastic block against the metal rail end to end and slide the carriage from one to the other. Always do this if you can.
+* Use a screwdriver to lift the contact lever of the Z home switch before sliding the Z cam onto the stepper shaft.
+ 
+C Axes
+---
+* Pretty simple. See the pictures.
+* Don't forget the small o-ring that goes around the shaft of each C axis motor before screwing it into the C mount.
+* A drop of a teflon or silicone based lubricant on the shaft o-ring helps keeps the motion smooth. Just rub it around the o-ring.
+
+Nozzle Assemblies
+---
+* The Fuji CP-6 nozzles have a small locking pin that must be removed. Removing it without deforming the shaft body is difficult. Use a twisting motion while you pull on the pin to help things along.
+* It doesn't take much pressure from the set screws to deform the nozzle shafts. Just use enough to lock them in. They are under no serious load, so they don't need much.
+
+Home Switches
+===
+* See photos for mounting positions of home switches. You will need to experiment a bit to find what works for your machine.
+* Home switches can be Normally Closed (NC) or Normally Open (NO). I used NC on X and Y and NO on Z, only because my Z switch had a broken contact on NC. Whatever you use, just make sure to set them up properly in the Smoothie config.
+
+Electronics
+===
+The electronics are pretty basic, especially if you've built any type of CNC machine previously. See the Electronics and Plumbing Diagram for the layout. Pay very careful attention to polarities when hooking things up and when you aren't sure, ask for help before applying power.
+
+Flyback Diodes
+---
+* Make sure to install flyback diodes on the vacuum pump and the four solenoids. You can use any basic power diode such as a [1N4001](http://www.adafruit.com/products/755). The diodes should be installed so that the cathode (line) connects to the positive connection and the anode to the negative. See the photos for an example.
+
+Smoothieboard
+---
+* You'll need to solder and install 3 jumpers on the Smoothieboard. See the Electronics and Plumbing Diagram for the location of the jumpers and the photos for a detailed look at them installed.
+* When setting up the power for the Smoothieboard pay very, VERY close attention to polarity. The Smoothieboard is labeled in a very confusing way.
+ 
+Plumbing
+===
+* See the Electronics and Plumbing Diagram for an overview.
+* Zip ties can be used to join the large aquarium tubing to the smaller hard tubing. Just slide a few inches of the smaller tubing inside the larger and clamp it down with a small zip tie.
+* You can also use zip ties to mount the exhaust to a short jumper of tubing.
+* Gently heat the end of the large tubing to fit it over the vacuum pump ports. Make sure you don't get it too close to a flame or it will deform.
+* The hard tubing terminates at the nozzles. On my prints of the C mount I was able to just cut the tubing at a little angle and then shove it into the C mount holes. If yours is loose just add a little hot glue to make a good seal.
