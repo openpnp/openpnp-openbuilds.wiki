@@ -34,10 +34,26 @@ The machine is a dual nozzle, cartesian, belt driven pick and place. It has a Y 
 
 3D Printed Parts
 ===
-All parts on the original build are printed from ABS on a Lulzbot Mini using the "Normal" quality profile. See https://github.com/openpnp/openpnp-openbuilds/tree/develop/Mechanical/3D%20Printed/STL for the STLs.
+All parts on the original build are printed from ABS using Cura on a Lulzbot Mini using the "Medium" quality profile. The Cura profile is available at http://download.lulzbot.com/Mini/1.0/software/cura/profiles/PLA_medium_mini.ini
 
-You will need the following quantities of the listed parts:
-**TODO: 3D printed part list**
+You will need to print the following parts:
+
+Part | Quantity | Notes
+---- | -------- | -----
+[Air Equipment Holder](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/Air%20Equipment%20Holder.stl)|1|Mounts on the rear of the frame and provides a base for the solenoids to sit on.
+[Cable Carrier Bracket 10x20 L](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/Cable%20Carrier%20Bracket%2010x20%20L.stl)|4|Mounts to X and Y axes to support the cable carrier.
+[Cable Carrier Bracket 10x20 Straight](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/Cable%20Carrier%20Bracket%2010x20%20Straight.stl)|1|Mounted to the top of the Z stepper with a zip tie to connect the cable carrier.
+[LED-Ring-Mount-40mm.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/LED-Ring-Mount-40mm.stl)|1|
+[OpenPnP-OpenBuilds-C-Mount-Right.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/OpenPnP-OpenBuilds-C-Mount-Right.stl)|1|
+[OpenPnP-OpenBuilds-C-Mount.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/OpenPnP-OpenBuilds-C-Mount.stl)|1|
+[OpenPnP-OpenBuilds-Camera-Mount.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/OpenPnP-OpenBuilds-Camera-Mount.stl)|1|
+[OpenPnP-OpenBuilds-Z-Cam.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/OpenPnP-OpenBuilds-Z-Cam.stl)|1|
+[OpenPnP-OpenBuilds-Z-Plate.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/OpenPnP-OpenBuilds-Z-Plate.stl)|1|The base plate for the head.
+[RYD-120-12-Cover-A.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/RYD-120-12-Cover-A.stl)|1|A cover for the RYD-120-12 power supply with a slot for a switch / fuse / socket combo.
+[Smoothieboard X5 90 Degree Mount.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/Smoothieboard%20X5%2090%20Degree%20Mount.stl)|1|
+[Valves and Sensors Middle.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/Valves%20and%20Sensors%20Middle.stl)|1|Sits on top of the lower solenoids and forms a base for the upper solenoids.
+
+Aside from the required parts above, you should explore https://github.com/openpnp/openpnp-openbuilds/tree/develop/Mechanical/3D%20Printed/STL for things such as PCB mounts, feeders and other accessories.
 
 Frame
 ===
