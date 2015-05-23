@@ -12,6 +12,10 @@ Getting Help
 ===
 See the [OpenPnP Home Page](http://openpnp.org) for information about staying in touch. The IRC channel is the best bet for live help and the mailing list is the second best. Be prepared to show photos of what you are having trouble with.
 
+Giving Back
+===
+If you decide to build this machine, please give back by adding to this documentation. If you find things that are outdated, incorrect or could be explained better, just hit that Edit button up there and do it. This is a Wiki and the best way for it to grow is for people to lend a hand.
+
 Tools and Equipment Needed
 ===
 * 3D Printer for printing the plastic parts. The original build uses ABS and that is what is recommended.
@@ -24,6 +28,10 @@ Tools and Equipment Needed
 * Needle nose and channel lock pliers.
 * Tweezers.
 * All of the zip ties. In the world.
+
+Photos
+===
+Photos of the build, along with diagrams are scattered throughout this documentation. You can find the full resolution versions all in once place, at https://github.com/openpnp/openpnp-openbuilds/tree/develop/Images
 
 Bill of Materials
 ===
@@ -114,6 +122,8 @@ Home Switches
 Electronics
 ===
 The electronics are pretty basic, especially if you've built any type of CNC machine previously. See the [Electronics and Plumbing Diagram](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/Electronics%20and%20Plumbing.png) for the layout. Pay very careful attention to polarities when hooking things up and when you aren't sure, ask for help before applying power.
+
+Note in the diagram below that the MOSFET polarities are not all in the same direction. Check your connections against the diagrams three times before applying power. Don't say I didn't warn you.
 
 ![](https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/Images/Electronics%20and%20Plumbing.png) 
 
