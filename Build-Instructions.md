@@ -63,7 +63,7 @@ Part | Quantity | Notes
 [OpenPnP-OpenBuilds-Z-Plate.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/OpenPnP-OpenBuilds-Z-Plate.stl)|1|The base plate for the head.
 [RYD-120-12-Cover-A.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/RYD-120-12-Cover-A.stl)|1|A cover for the RYD-120-12 power supply with a slot for a switch / fuse / socket combo.
 [Smoothieboard X5 90 Degree Mount.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/Smoothieboard%20X5%2090%20Degree%20Mount.stl)|1|
-[Valves and Sensors Middle.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/Valves%20and%20Sensors%20Middle.stl)|1|Sits on top of the lower solenoids and forms a base for the upper solenoids.
+[Valves and Sensors Middle.stl](https://github.com/openpnp/openpnp-openbuilds/blob/develop/Mechanical/3D%20Printed/STL/Valves%20and%20Sensors%20Middle.stl)|2|Sits on top of the lower solenoids and forms a base for the upper solenoids. Second print sits on top the upper solenoids.
 
 Aside from the required parts above, you should explore https://github.com/openpnp/openpnp-openbuilds/tree/develop/Mechanical/3D%20Printed/STL for things such as PCB mounts, feeders and other accessories.
 
