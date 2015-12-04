@@ -159,10 +159,11 @@ Configuration
 
 OpenPnP
 ---
-1. Start OpenPnP at least once so that your configuration is created.
-2. Then copy https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/OpenPnP/machine.xml to your [OpenPnP configuration directory](https://github.com/openpnp/openpnp/wiki/FAQ#where-are-configuration-and-log-files-located). 
-3. Edit the machine.xml file and change the serial port in the driver section to the correct port for your machine.
-4. Start OpenPnP and it will load the new config. 
+1. Install OpenPnP: https://github.com/openpnp/openpnp/wiki/User-Manual#installation
+2. Start OpenPnP at least once so that your configuration is created.
+3. Then copy https://raw.githubusercontent.com/openpnp/openpnp-openbuilds/develop/OpenPnP/machine.xml to your [OpenPnP configuration directory](https://github.com/openpnp/openpnp/wiki/FAQ#where-are-configuration-and-log-files-located). 
+4. Edit the machine.xml file and change the serial port in the driver section to the correct port for your machine.
+5. Start OpenPnP and it will load the new config. 
 
 Smoothie
 ---
